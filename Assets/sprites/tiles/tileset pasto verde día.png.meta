@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: 2468f10ac01a29f44b8f0ea4b97cd266
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7087524783595593148
+    second: "tileset pasto verde d\xEDa_0"
+  - first:
+      213: 3831815849480235120
+    second: "tileset pasto verde d\xEDa_1"
+  - first:
+      213: -4668472724166899761
+    second: "tileset pasto verde d\xEDa_2"
+  - first:
+      213: 5173466347080064599
+    second: "tileset pasto verde d\xEDa_3"
+  - first:
+      213: -4508990339229307477
+    second: "tileset pasto verde d\xEDa_4"
+  - first:
+      213: -7330315981699600305
+    second: "tileset pasto verde d\xEDa_5"
+  - first:
+      213: 2720363701790934267
+    second: "tileset pasto verde d\xEDa_6"
+  - first:
+      213: -6018352913327479778
+    second: "tileset pasto verde d\xEDa_7"
+  - first:
+      213: 6005372483970910359
+    second: "tileset pasto verde d\xEDa_8"
+  - first:
+      213: -197660882234804924
+    second: "tileset pasto verde d\xEDa_9"
+  - first:
+      213: 4865930605944655288
+    second: "tileset pasto verde d\xEDa_10"
+  - first:
+      213: -1174380463585968851
+    second: "tileset pasto verde d\xEDa_11"
+  - first:
+      213: -8880548535995405466
+    second: "tileset pasto verde d\xEDa_12"
+  - first:
+      213: -2433974957764005223
+    second: "tileset pasto verde d\xEDa_13"
+  - first:
+      213: 4606230804751220757
+    second: "tileset pasto verde d\xEDa_14"
+  - first:
+      213: 3753818628224077933
+    second: "tileset pasto verde d\xEDa_15"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 10
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_0"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 154
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cbd1ef64d32fb5260800000000000000
+      internalID: 7087524783595593148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_1"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 121
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0782bf896385d2530800000000000000
+      internalID: 3831815849480235120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_2"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 154
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc78e60cac0463fb0800000000000000
+      internalID: -4668472724166899761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_3"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 121
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e15238b38dbc740800000000000000
+      internalID: 5173466347080064599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_4"
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 154
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bada1961d29dc61c0800000000000000
+      internalID: -4508990339229307477
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_5"
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 121
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f403d6bc37c754a90800000000000000
+      internalID: -7330315981699600305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_6"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 154
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf48d19af5ca0c520800000000000000
+      internalID: 2720363701790934267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_7"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 121
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14ad2479e38a7ca0800000000000000
+      internalID: -6018352913327479778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_8"
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 88
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 798cdf2d47e575350800000000000000
+      internalID: 6005372483970910359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_9"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 88
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44577609974c14df0800000000000000
+      internalID: -197660882234804924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_10"
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 88
+        width: 34
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bd4805fa12478340800000000000000
+      internalID: 4865930605944655288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_11"
+      rect:
+        serializedVersion: 2
+        x: 105
+        y: 88
+        width: 32
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dbcc4c033c3bfe0800000000000000
+      internalID: -1174380463585968851
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_12"
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 51
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66be06d5824f1c480800000000000000
+      internalID: -8880548535995405466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_13"
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 51
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 992b742fba8c83ed0800000000000000
+      internalID: -2433974957764005223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_14"
+      rect:
+        serializedVersion: 2
+        x: 67
+        y: 51
+        width: 35
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51088a6138e9cef30800000000000000
+      internalID: 4606230804751220757
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "tileset pasto verde d\xEDa_15"
+      rect:
+        serializedVersion: 2
+        x: 104
+        y: 51
+        width: 34
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d605a8e572e381430800000000000000
+      internalID: 3753818628224077933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "tileset pasto verde d\xEDa_0": 7087524783595593148
+      "tileset pasto verde d\xEDa_1": 3831815849480235120
+      "tileset pasto verde d\xEDa_10": 4865930605944655288
+      "tileset pasto verde d\xEDa_11": -1174380463585968851
+      "tileset pasto verde d\xEDa_12": -8880548535995405466
+      "tileset pasto verde d\xEDa_13": -2433974957764005223
+      "tileset pasto verde d\xEDa_14": 4606230804751220757
+      "tileset pasto verde d\xEDa_15": 3753818628224077933
+      "tileset pasto verde d\xEDa_2": -4668472724166899761
+      "tileset pasto verde d\xEDa_3": 5173466347080064599
+      "tileset pasto verde d\xEDa_4": -4508990339229307477
+      "tileset pasto verde d\xEDa_5": -7330315981699600305
+      "tileset pasto verde d\xEDa_6": 2720363701790934267
+      "tileset pasto verde d\xEDa_7": -6018352913327479778
+      "tileset pasto verde d\xEDa_8": 6005372483970910359
+      "tileset pasto verde d\xEDa_9": -197660882234804924
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
